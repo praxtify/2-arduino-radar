@@ -27,7 +27,7 @@ The **radar display** on the computer reads these lines and draws them on a semi
 
 [![Arduino](https://img.shields.io/badge/Arduino-UNO%20R4%20WiFi-00878F?logo=arduino&logoColor=white)](https://docs.arduino.cc/hardware/uno-r4-wifi/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![License: PolyForm Noncommercial](https://img.shields.io/badge/License-PolyForm%20Noncommercial-orange.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@praxtify-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
 
 </div>
@@ -172,7 +172,7 @@ Tested with: Python 3.13 · Matplotlib 3.11 · NumPy 2.5 · pySerial 3.5 (Window
 ├── ornek-olcum.txt         # sample serial port recording for trying it without a board
 ├── requirements.txt        # matplotlib, numpy, pyserial (radar display only)
 ├── docs/                   # README images
-└── LICENSE                 # MIT (project code)
+└── LICENSE                 # PolyForm Noncommercial (project code)
 ```
 
 ## How it works
@@ -243,7 +243,9 @@ the measurement time each one takes about 40 ms, so a full sweep (there and back
 
 ## Credits and licenses
 
-The **project code** in this repo ([`radar.ino`](radar/radar.ino) and [`radar_ekrani.py`](radar_ekrani.py)) is released under the [MIT license](LICENSE).
+> **Noncommercial use only.** You may use, study and modify this project for personal, educational and research purposes. Commercial use (selling it, or using it in paid products, courses or services) is not permitted without our written permission. Contact us via [praxtify.com](https://praxtify.com).
+
+The **project code** in this repo ([`radar.ino`](radar/radar.ino) and [`radar_ekrani.py`](radar_ekrani.py)) is released under the [PolyForm Noncommercial 1.0.0 license](LICENSE).
 The libraries used come with their own licenses and are not included in the repo:
 
 | Component | Source | License | Installation |
@@ -308,7 +310,7 @@ Bilgisayardaki **radar ekranı** bu satırları okuyup yarım daire radarda çiz
 
 [![Arduino](https://img.shields.io/badge/Arduino-UNO%20R4%20WiFi-00878F?logo=arduino&logoColor=white)](https://docs.arduino.cc/hardware/uno-r4-wifi/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Lisans: MIT](https://img.shields.io/badge/Lisans-MIT-green.svg)](LICENSE)
+[![Lisans: PolyForm Noncommercial](https://img.shields.io/badge/Lisans-PolyForm%20Noncommercial-orange.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@praxtify-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
 
 </div>
@@ -452,7 +454,7 @@ Test edilen ortam: Python 3.13 · Matplotlib 3.11 · NumPy 2.5 · pySerial 3.5 (
 ├── ornek-olcum.txt         # kart olmadan denemek için örnek seri port kaydı
 ├── requirements.txt        # matplotlib, numpy, pyserial (yalnız radar ekranı için)
 ├── docs/                   # README görselleri
-└── LICENSE                 # MIT (proje kodu)
+└── LICENSE                 # PolyForm Noncommercial (proje kodu)
 ```
 
 ## Nasıl çalışıyor?
@@ -523,7 +525,9 @@ Servo bir uçtan öbürüne gidip geri döner, her derecede bir ölçüm. Bir y�
 
 ## Kaynaklar ve lisanslar
 
-Bu repodaki **proje kodu** ([`radar.ino`](radar/radar.ino) ve [`radar_ekrani.py`](radar_ekrani.py)) [MIT lisansı](LICENSE)
+> **Yalnızca ticari olmayan kullanım.** Bu projeyi kişisel, eğitim ve araştırma amaçlarıyla kullanabilir, inceleyebilir ve değiştirebilirsiniz. Ticari kullanım (satış ya da ücretli ürün, kurs veya hizmetlerde kullanım) yazılı iznimiz olmadan yasaktır. İzin için [praxtify.com](https://praxtify.com) üzerinden bize ulaşın.
+
+Bu repodaki **proje kodu** ([`radar.ino`](radar/radar.ino) ve [`radar_ekrani.py`](radar_ekrani.py)) [PolyForm Noncommercial 1.0.0 lisansı](LICENSE)
 ile yayımlanır. Kullanılan kütüphaneler kendi lisanslarıyla gelir ve repoya dahil değildir:
 
 | Bileşen | Kaynak | Lisans | Kurulum |
@@ -588,7 +592,7 @@ auf die serielle Schnittstelle geschrieben. Die **Radaranzeige** am Computer lie
 
 [![Arduino](https://img.shields.io/badge/Arduino-UNO%20R4%20WiFi-00878F?logo=arduino&logoColor=white)](https://docs.arduino.cc/hardware/uno-r4-wifi/)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Lizenz: MIT](https://img.shields.io/badge/Lizenz-MIT-green.svg)](LICENSE)
+[![Lizenz: PolyForm Noncommercial](https://img.shields.io/badge/Lizenz-PolyForm%20Noncommercial-orange.svg)](LICENSE)
 [![YouTube](https://img.shields.io/badge/YouTube-@praxtify-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
 
 </div>
@@ -733,7 +737,7 @@ Getestet mit: Python 3.13 · Matplotlib 3.11 · NumPy 2.5 · pySerial 3.5 (Windo
 ├── ornek-olcum.txt         # Beispielaufnahme der seriellen Schnittstelle zum Testen ohne Board
 ├── requirements.txt        # matplotlib, numpy, pyserial (nur für die Radaranzeige)
 ├── docs/                   # Bilder für die README
-└── LICENSE                 # MIT (Projektcode)
+└── LICENSE                 # PolyForm Noncommercial (Projektcode)
 ```
 
 ## So funktioniert es
@@ -804,7 +808,9 @@ Messdauer braucht jede etwa 40 ms, ein vollständiger Durchlauf (hin und zurück
 
 ## Quellen und Lizenzen
 
-Der **Projektcode** in diesem Repo ([`radar.ino`](radar/radar.ino) und [`radar_ekrani.py`](radar_ekrani.py)) steht unter der [MIT-Lizenz](LICENSE).
+> **Nur nichtkommerzielle Nutzung.** Sie dürfen dieses Projekt für private Zwecke, Bildung und Forschung nutzen, untersuchen und verändern. Kommerzielle Nutzung (Verkauf oder Einsatz in kostenpflichtigen Produkten, Kursen oder Dienstleistungen) ist ohne unsere schriftliche Genehmigung nicht gestattet. Kontaktieren Sie uns über [praxtify.com](https://praxtify.com).
+
+Der **Projektcode** in diesem Repo ([`radar.ino`](radar/radar.ino) und [`radar_ekrani.py`](radar_ekrani.py)) steht unter der [PolyForm-Noncommercial-1.0.0-Lizenz](LICENSE).
 Die verwendeten Bibliotheken haben ihre eigenen Lizenzen und sind nicht im Repo enthalten:
 
 | Komponente | Quelle | Lizenz | Installation |
