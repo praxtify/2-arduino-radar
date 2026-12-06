@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="docs/kapak.jpg" alt="Masanın radarı — Praxtify" width="100%">
+<a href="https://youtu.be/5oDSTyySdLE"><img src="docs/kapak.jpg" alt="Masanın radarı — Praxtify · watch the video on YouTube" width="100%"></a>
 
 ### 🇬🇧 [English](#en) &nbsp;·&nbsp; 🇹🇷 [Türkçe](#tr) &nbsp;·&nbsp; 🇩🇪 [Deutsch](#de)
 
@@ -18,7 +18,7 @@
 
 # Ultrasonic Radar with Arduino · UNO R4 WiFi + SG90 + HC-SR04
 
-[![Video tutorial: coming soon](https://img.shields.io/badge/Video_Tutorial-Coming_Soon-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Watch the video tutorial on YouTube](https://img.shields.io/badge/Video_Tutorial-Watch_on_YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/5oDSTyySdLE)
 [![Website: praxtify.com](https://img.shields.io/badge/praxtify.com-Website-111111?style=for-the-badge)](https://praxtify.com)
 
 **With a servo, a sound sensor and an Arduino, we map the desk like a radar.** The SG90 servo sweeps the HC-SR04 ultrasonic sensor
@@ -60,7 +60,7 @@ The **radar display** on the computer reads these lines and draws them on a semi
 | Serial communication | Sending each measurement to the computer as an `angle,distance` line |
 | Visualisation | Drawing the serial port lines on a semicircular radar display in Python |
 
-The whole Arduino code is **a single file, 42 lines**: [`radar/radar.ino`](radar/radar.ino). It is identical to the code explained in the video.
+The whole Arduino code is **a single file, 42 lines**: [`radar/radar.ino`](radar/radar.ino). It is identical to the code explained in the [video](https://youtu.be/5oDSTyySdLE) (audio in English, Turkish and German).
 
 ## Hardware
 
@@ -301,7 +301,7 @@ For questions, bugs or suggestions, open an [issue](../../issues). If you like t
 
 # Arduino ile Ultrasonik Radar · UNO R4 WiFi + SG90 + HC-SR04
 
-[![Video anlatım: yakında](https://img.shields.io/badge/Video_Anlat%C4%B1m-Yak%C4%B1nda-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Video anlatımı YouTube'da izle](https://img.shields.io/badge/Video_Anlat%C4%B1m-YouTube%27da_%C4%B0zle-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/5oDSTyySdLE)
 [![Web sitesi: praxtify.com](https://img.shields.io/badge/praxtify.com-Web_Sitesi-111111?style=for-the-badge)](https://praxtify.com)
 
 **Bir servo, bir ses sensörü ve bir Arduino ile masanın radarını çıkarıyoruz.** SG90 servo, HC-SR04 ultrasonik sensörü
@@ -343,7 +343,7 @@ Bilgisayardaki **radar ekranı** bu satırları okuyup yarım daire radarda çiz
 | Seri haberleşme | Her ölçümü `açı,mesafe` satırı olarak bilgisayara gönderme |
 | Görselleştirme | Seri port satırlarını Python'da yarım daire radar ekranına çizme |
 
-Arduino kodunun tamamı **tek dosya, 42 satır**: [`radar/radar.ino`](radar/radar.ino). Videoda anlatılan kodla birebir aynıdır.
+Arduino kodunun tamamı **tek dosya, 42 satır**: [`radar/radar.ino`](radar/radar.ino). [Videoda](https://youtu.be/5oDSTyySdLE) anlatılan kodla birebir aynıdır (Türkçe, İngilizce ve Almanca ses).
 
 ## Donanım
 
@@ -583,7 +583,7 @@ Soru, hata ya da öneri için bir [issue](../../issues) aç. Projeyi beğendiyse
 
 # Ultraschall-Radar mit Arduino · UNO R4 WiFi + SG90 + HC-SR04
 
-[![Video-Tutorial: demnächst](https://img.shields.io/badge/Video--Tutorial-Demn%C3%A4chst-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@praxtify)
+[![Video-Tutorial auf YouTube ansehen](https://img.shields.io/badge/Video--Tutorial-Auf_YouTube_ansehen-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/5oDSTyySdLE)
 [![Webseite: praxtify.com](https://img.shields.io/badge/praxtify.com-Webseite-111111?style=for-the-badge)](https://praxtify.com)
 
 **Mit einem Servo, einem Schallsensor und einem Arduino bauen wir ein Radar für den Schreibtisch.** Das SG90-Servo dreht den
@@ -625,7 +625,7 @@ auf die serielle Schnittstelle geschrieben. Die **Radaranzeige** am Computer lie
 | Serielle Kommunikation | Jede Messung als Zeile `Winkel,Entfernung` an den Computer senden |
 | Visualisierung | Die Zeilen der seriellen Schnittstelle in Python auf eine halbkreisförmige Radaranzeige zeichnen |
 
-Der gesamte Arduino-Code ist **eine einzige Datei mit 42 Zeilen**: [`radar/radar.ino`](radar/radar.ino). Er ist identisch mit dem Code, der im Video erklärt wird.
+Der gesamte Arduino-Code ist **eine einzige Datei mit 42 Zeilen**: [`radar/radar.ino`](radar/radar.ino). Er ist identisch mit dem Code, der im [Video](https://youtu.be/5oDSTyySdLE) erklärt wird (Ton auf Deutsch, Englisch und Türkisch).
 
 ## Bauteile
 
